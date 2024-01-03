@@ -1,1 +1,1 @@
-[Primeiro Texto](/primeiro texto)
+[Primeiro Texto](https://github.com/bulbur123/bulbur123.github.io/wiki/Primeiro-texto)
